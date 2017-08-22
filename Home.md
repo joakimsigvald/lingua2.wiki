@@ -1,8 +1,11 @@
-TODO
-
+DONE
+========
 * Codify translation into token/wordclass/modifier's as compact as possible
 * Handwrite patterns for scoring (negative and positive); add sum of matching score for total score of each sequence
 make sure definite possessive tests pass
+
+TODO
+========
 * Handle double-nouns not in the dictionary (e.g. web page = webbsida)
 * Add adjectives
 * Add verbs
