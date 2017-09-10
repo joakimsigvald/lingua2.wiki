@@ -3,12 +3,14 @@ DONE
 * Codify translation into token/wordclass/modifier's as compact as possible
 * Handwrite patterns for scoring (negative and positive); add sum of matching score for total score of each sequence
 make sure definite possessive tests pass
+* Handle double-nouns not in the dictionary (e.g. web page = webbsida)
+* Add adjectives
+* Add verbs present
 
 TODO
 ========
-* Handle double-nouns not in the dictionary (e.g. web page = webbsida)
-* Add adjectives
 * Add verbs
+- active present, past, future
 * Use neural network instead of handwritten patterns to score sequences
 * Add more words, modifiers and classes
 * Handle reordering of words
