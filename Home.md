@@ -9,8 +9,7 @@ make sure definite possessive tests pass
 
 TODO
 ========
-* Add verbs
-- active present, past, future
+* Other verb forms (active present, past, future)
 * Use neural network instead of handwritten patterns to score sequences
 * Add more words, modifiers and classes
 * Handle reordering of words
