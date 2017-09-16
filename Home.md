@@ -5,22 +5,26 @@ DONE
 make sure definite possessive tests pass
 * Handle double-nouns not in the dictionary (e.g. web page = webbsida)
 * Add adjectives
+* Add pronouns
 * Add verbs present
 * Add verbs present participle
 * Add verbs past
 * Log reason for choosing a particular translation
+* Handle reordering of words
 
 TODO
 ========
 * More verb forms (past, future)
+* Prepositions
+* Other value-types than numbers, such as dates
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
 * Use neural network instead of handwritten patterns to score sequences
 * Add more words, modifiers and classes
-* Handle reordering of words
 * Handle back-refering articles
 * Handle synonyms
 * Use neural network to select synonym
-* Make tool for maintaining theasaurus and retrain neural network with new positive and negative example
+* Migrate to Azure
+* Make tool for maintaining theasaurus and re-train neural network with new positive and negative example
 * Allow to browse all examples and change examples
 * Generalize to translate swedish to english
 * Generalize to translate swedish to/from norwegian
