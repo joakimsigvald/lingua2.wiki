@@ -6,10 +6,14 @@ make sure definite possessive tests pass
 * Handle double-nouns not in the dictionary (e.g. web page = webbsida)
 * Add adjectives
 * Add verbs present
+* Add verbs present participle
+* Add verbs past
+* Log reason for choosing a particular translation
 
 TODO
 ========
-* Other verb forms (active present, past, future)
+* More verb forms (past, future)
+* Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
 * Use neural network instead of handwritten patterns to score sequences
 * Add more words, modifiers and classes
 * Handle reordering of words
