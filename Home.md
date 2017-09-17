@@ -13,10 +13,10 @@ make sure definite possessive tests pass
 * Handle reordering of words
 * More verb forms (past, future)
 * Pronouns
+* Prepositions
 
 TODO
 ========
-* Prepositions
 * Conjunctions
 * Other value-types than numbers, such as dates
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
