@@ -12,10 +12,10 @@ make sure definite possessive tests pass
 * Log reason for choosing a particular translation
 * Handle reordering of words
 * More verb forms (past, future)
+* Pronouns
 
 TODO
 ========
-* Pronouns
 * Prepositions
 * Conjunctions
 * Other value-types than numbers, such as dates
