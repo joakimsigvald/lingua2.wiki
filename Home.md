@@ -11,10 +11,10 @@ make sure definite possessive tests pass
 * Add verbs past
 * Log reason for choosing a particular translation
 * Handle reordering of words
+* More verb forms (past, future)
 
 TODO
 ========
-* More verb forms (past, future)
 * Prepositions
 * Other value-types than numbers, such as dates
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
