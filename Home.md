@@ -18,7 +18,6 @@ TODO
 * Pronouns
 * Prepositions
 * Conjunctions
-* Genetive
 * Other value-types than numbers, such as dates
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
 * Use neural network instead of handwritten patterns to score sequences
