@@ -22,7 +22,8 @@ TODO
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
 * Use neural network instead of handwritten patterns to score sequences
 * Add more words, modifiers and classes
-* Handle back-refering articles
+* Handle back-refering prepositions
+* Handle forward-refering prepositions
 * Handle synonyms
 * Use neural network to select synonym
 * Migrate to Azure
