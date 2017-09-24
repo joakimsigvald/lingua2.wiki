@@ -18,9 +18,9 @@ make sure definite possessive tests pass
 
 TODO
 ========
-* Other value-types than numbers, such as dates
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
 * Use neural network instead of handwritten patterns to score sequences
+* Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle back-refering prepositions
 * Handle forward-refering prepositions
