@@ -14,10 +14,10 @@ make sure definite possessive tests pass
 * More verb forms (past, future)
 * Pronouns
 * Prepositions
+* Conjunctions
 
 TODO
 ========
-* Conjunctions
 * Other value-types than numbers, such as dates
 * Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
 * Use neural network instead of handwritten patterns to score sequences
