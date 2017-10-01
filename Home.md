@@ -15,11 +15,12 @@ make sure definite possessive tests pass
 * Pronouns
 * Prepositions
 * Conjunctions
+* Put configurable parts (theasurus and grammatical rules) in files separate from the code
 
 TODO
 ========
-* Put configurable parts (theasurus, grammatical rules and test cases) in files separate from the code
-* Use neural network instead of handwritten patterns to score sequences
+* Put test cases in files separate from the code
+* Use machine learning instead of handwritten patterns to score sequences
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle back-refering prepositions
