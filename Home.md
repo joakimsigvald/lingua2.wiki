@@ -21,6 +21,7 @@ TODO
 ========
 * Put test cases in files separate from the code
 * Use machine learning instead of handwritten patterns to score sequences
+* Standard variations for word-forms as rules, only record deviations in word lists
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle back-refering prepositions
