@@ -20,7 +20,11 @@ make sure definite possessive tests pass
 TODO
 ========
 * Put test cases in files separate from the code
-* Use machine learning instead of handwritten patterns to score sequences
+* More efficient and flexible pattern codes (8 bit word class, 24 bit modifier, incl. one bit ex/inc switch)
+  - 1000...000 means any modifier(s), 1000...0001 means must include last bit (but possibly more)
+  - 1111...111 means inclusive variable (include same as other variables)
+  - 0111...111 means exclusive variable (do not include more modifiers than other variables)
+* Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
