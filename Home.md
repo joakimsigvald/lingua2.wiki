@@ -16,10 +16,10 @@ make sure definite possessive tests pass
 * Prepositions
 * Conjunctions
 * Put configurable parts (theasurus and grammatical rules) in files separate from the code
+* Put test cases in files separate from the code
 
 TODO
 ========
-* Put test cases in files separate from the code
 * More efficient and flexible pattern codes (8 bit word class, 24 bit modifier, incl. one bit ex/inc switch)
   - 1000...000 means any modifier(s), 1000...0001 means must include last bit (but possibly more)
   - 1111...111 means inclusive variable (include same as other variables)
