@@ -26,11 +26,13 @@ TODO
   - 0111...111 means exclusive variable (do not include more modifiers than other variables)
 * Optimize translator
 * Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
-- or A* search
+  - or A* search
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle back-refering prepositions
+  - The *police* refused the protesters permit because *they* feared violence
+  - The police refused the *protesters* permit because *they* advocated violence
 * Handle forward-refering prepositions
 * Handle synonyms
 * Use neural network to select synonym
