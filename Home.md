@@ -17,14 +17,16 @@ make sure definite possessive tests pass
 * Conjunctions
 * Put configurable parts (theasurus and grammatical rules) in files separate from the code
 * Put test cases in files separate from the code
+* More efficient pattern codes (5 bit word class, 11 bit modifier, overloaded for different word classes)
 
 TODO
 ========
-* More efficient and flexible pattern codes (8 bit word class, 24 bit modifier, incl. one bit ex/inc switch)
-  - 1000...000 means any modifier(s), 1000...0001 means must include last bit (but possibly more)
-  - 1111...111 means inclusive variable (include same as other variables)
-  - 0111...111 means exclusive variable (do not include more modifiers than other variables)
 * Optimize translator
+* More flexible modifier codes - 10 bit modifier + one modifier switch:
+  - 0000...0XX means must include exactly X
+  - 1000...0XX means must include at least X
+  - 0111...111 means must include all modifier(s) / alt. variable: all modifiers with this pattern must be same
+  - 1111...111 means matches any modifier(s)
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
   - or A* search
