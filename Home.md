@@ -32,10 +32,10 @@ TODO
   - or A* search
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
-* Handle back-refering prepositions
+* Handle back-refering pronouns
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
-* Handle forward-refering prepositions
+* Handle forward-refering pronouns
 * Handle synonyms
 * Use neural network to select synonym
 * Migrate to Azure
