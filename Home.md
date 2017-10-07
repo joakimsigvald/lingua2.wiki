@@ -19,9 +19,12 @@ make sure definite possessive tests pass
 * Put test cases in files separate from the code
 * More efficient pattern codes (5 bit word class, 11 bit modifier, overloaded for different word classes)
 
+In progress
+========
+* Simpify & optimize translator
+
 TODO
 ========
-* Optimize translator
 * More flexible modifier codes - 10 bit modifier + one modifier switch:
   - 0000...0XX means must include exactly X
   - 1000...0XX means must include at least X
