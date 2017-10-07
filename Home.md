@@ -25,9 +25,9 @@ TODO
   - 1111...111 means inclusive variable (include same as other variables)
   - 0111...111 means exclusive variable (do not include more modifiers than other variables)
 * Optimize translator
+* Standard variations for word-forms as rules, only record deviations in word lists
 * Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
   - or A* search
-* Standard variations for word-forms as rules, only record deviations in word lists
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle back-refering prepositions
