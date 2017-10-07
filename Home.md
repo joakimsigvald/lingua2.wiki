@@ -19,7 +19,7 @@ make sure definite possessive tests pass
 * Put test cases in files separate from the code
 * More efficient pattern codes (5 bit word class, 11 bit modifier, overloaded for different word classes)
 
-In progress
+IN PROGRESS
 ========
 * Simpify & optimize translator
 
