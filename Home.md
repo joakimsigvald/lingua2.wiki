@@ -27,14 +27,14 @@ IN PROGRESS
 
 TODO
 ========
+* Standard variations for word-forms as rules, only record deviations in word lists
+* Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
+  - or A* search
 * More flexible modifier codes - 10 bit modifier + one modifier switch:
   - 0000...0XX means must include exactly X
   - 1000...0XX means must include at least X
   - 0111...111 means must include all modifier(s) / alt. variable: all modifiers with this pattern must be same
   - 1111...111 means matches any modifier(s)
-* Standard variations for word-forms as rules, only record deviations in word lists
-* Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
-  - or A* search
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle back-refering pronouns
