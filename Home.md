@@ -22,6 +22,8 @@ make sure definite possessive tests pass
 IN PROGRESS
 ========
 * Simpify & optimize translator
+  - move merging of conjunctinos and compounds to same place before evaluation
+  - convert to codes as early as possible in the process and use final code sequence to select translations from original tree
 
 TODO
 ========
