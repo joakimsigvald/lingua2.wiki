@@ -28,6 +28,7 @@ IN PROGRESS
 
 TODO
 ========
+* Apply tree-pruning if possible
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
   - or A* search
