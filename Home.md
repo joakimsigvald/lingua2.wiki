@@ -18,12 +18,13 @@ make sure definite possessive tests pass
 * Put configurable parts (theasurus and grammatical rules) in files separate from the code
 * Put test cases in files separate from the code
 * More efficient pattern codes (5 bit word class, 11 bit modifier, overloaded for different word classes)
-
-IN PROGRESS
-========
 * Simpify & optimize translator
   - move merging of conjunctinos and compounds to same place before evaluation
   - convert to codes as early as possible in the process and use final code sequence to select translations from original tree
+  - translate phrases in parallell
+
+IN PROGRESS
+========
 
 TODO
 ========
