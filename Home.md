@@ -21,17 +21,18 @@ make sure definite possessive tests pass
 * Simpify & optimize translator
   - move merging of conjunctinos and compounds to same place before evaluation
   - convert to codes as early as possible in the process and use final code sequence to select translations from original tree
-  - translate phrases in parallell
 
 IN PROGRESS
 ========
+* Use search/machine learning instead of handwritten patterns to score sequences
+  - learn reordering-patterns
+  - optimice training (test cases in optimal order, test recently failed cases first, during training: put failed tests last in list until next failed test has already been postponed)
+  - save reordered test cases and learned patterns after success
 
 TODO
 ========
-* Apply tree-pruning if possible
+* Optimize TreeNodes by putting nodes in a dictionary
 * Standard variations for word-forms as rules, only record deviations in word lists
-* Use machine learning (genetic algorithm) instead of handwritten patterns to score sequences
-  - or A* search
 * More flexible modifier codes - 10 bit modifier + one modifier switch:
   - 0000...0XX means must include exactly X
   - 1000...0XX means must include at least X
@@ -39,7 +40,7 @@ TODO
   - 1111...111 means matches any modifier(s)
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
-* Handle back-refering pronouns
+* Handle back-refering pronouns (add attributes to words (positive/negative, active/passive) and use MAchine learning with tensor flow)
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
 * Handle forward-refering pronouns
@@ -49,5 +50,5 @@ TODO
 * Make tool for maintaining theasaurus and re-train neural network with new positive and negative example
 * Allow to browse all examples and change examples
 * Generalize to translate swedish to english
-* Generalize to translate swedish to/from norwegian
-* Add languages: German, finish etc.
+* Generalize to translate english to/from third language
+* Add more languages and translate frmo/to all possible pairs
