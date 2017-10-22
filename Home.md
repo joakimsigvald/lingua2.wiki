@@ -1,27 +1,3 @@
-DONE
-========
-* Codify translation into token/wordclass/modifier's as compact as possible
-* Handwrite patterns for scoring (negative and positive); add sum of matching score for total score of each sequence
-make sure definite possessive tests pass
-* Handle double-nouns not in the dictionary (e.g. web page = webbsida)
-* Add adjectives
-* Add pronouns
-* Add verbs present
-* Add verbs present participle
-* Add verbs past
-* Log reason for choosing a particular translation
-* Handle reordering of words
-* More verb forms (past, future)
-* Pronouns
-* Prepositions
-* Conjunctions
-* Put configurable parts (theasurus and grammatical rules) in files separate from the code
-* Put test cases in files separate from the code
-* More efficient pattern codes (5 bit word class, 11 bit modifier, overloaded for different word classes)
-* Simpify & optimize translator
-  - move merging of conjunctinos and compounds to same place before evaluation
-  - convert to codes as early as possible in the process and use final code sequence to select translations from original tree
-
 IN PROGRESS
 ========
 * Use search/machine learning instead of handwritten patterns to score sequences
@@ -52,3 +28,27 @@ TODO
 * Generalize to translate swedish to english
 * Generalize to translate english to/from third language
 * Add more languages and translate frmo/to all possible pairs
+
+DONE
+========
+* Codify translation into token/wordclass/modifier's as compact as possible
+* Handwrite patterns for scoring (negative and positive); add sum of matching score for total score of each sequence
+make sure definite possessive tests pass
+* Handle double-nouns not in the dictionary (e.g. web page = webbsida)
+* Add adjectives
+* Add pronouns
+* Add verbs present
+* Add verbs present participle
+* Add verbs past
+* Log reason for choosing a particular translation
+* Handle reordering of words
+* More verb forms (past, future)
+* Pronouns
+* Prepositions
+* Conjunctions
+* Put configurable parts (theasurus and grammatical rules) in files separate from the code
+* Put test cases in files separate from the code
+* More efficient pattern codes (5 bit word class, 11 bit modifier, overloaded for different word classes)
+* Simpify & optimize translator
+  - move merging of conjunctinos and compounds to same place before evaluation
+  - convert to codes as early as possible in the process and use final code sequence to select translations from original tree
