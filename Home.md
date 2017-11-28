@@ -2,8 +2,6 @@ IN PROGRESS
 ========
 * Use search/machine learning instead of handwritten patterns to score sequences
   - learn reordering-patterns
-  - optimice training (test cases in optimal order, test recently failed cases first, during training: put failed tests last in list until next failed test has already been postponed)
-  - save reordered test cases and learned patterns after success
 
 TODO
 ========
@@ -52,3 +50,6 @@ make sure definite possessive tests pass
 * Simpify & optimize translator
   - move merging of conjunctinos and compounds to same place before evaluation
   - convert to codes as early as possible in the process and use final code sequence to select translations from original tree
+* Use search/machine learning instead of handwritten patterns to score sequences
+  - optimice training (test cases in optimal order, test recently failed cases first, during training: put failed tests last in list until next failed test has already been postponed)
+  - save reordered test cases and learned patterns after success
