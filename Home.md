@@ -1,7 +1,5 @@
 IN PROGRESS
 ========
-* Use search/machine learning instead of handwritten patterns to score sequences
-  - learn reordering-patterns
 
 TODO
 ========
@@ -53,3 +51,4 @@ make sure definite possessive tests pass
 * Use search/machine learning instead of handwritten patterns to score sequences
   - optimice training (test cases in optimal order, test recently failed cases first, during training: put failed tests last in list until next failed test has already been postponed)
   - save reordered test cases and learned patterns after success
+  - learn reordering-patterns
