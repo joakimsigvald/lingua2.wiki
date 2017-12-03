@@ -1,6 +1,6 @@
 IN PROGRESS
 ========
-* Save learned reorderings
+
 TODO
 ========
 * Standard variations for word-forms as rules, only record deviations in word lists
@@ -52,3 +52,4 @@ make sure definite possessive tests pass
   - optimice training (test cases in optimal order, test recently failed cases first, during training: put failed tests last in list until next failed test has already been postponed)
   - save reordered test cases and learned patterns after success
   - learn reordering-patterns
+  - Save learned reorderings
