@@ -1,6 +1,6 @@
 IN PROGRESS
 ========
-
+* Save learned reorderings
 TODO
 ========
 * Standard variations for word-forms as rules, only record deviations in word lists
