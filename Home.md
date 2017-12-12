@@ -9,7 +9,7 @@ TODO
 ========
 * Optimize pattern learning
 * Standard variations for word-forms as rules, only record deviations in word lists
-* Handle back-refering pronouns (add attributes to words (positive/negative, active/passive) and use MAchine learning with tensor flow)
+* Handle back-refering pronouns (add attributes to words (positive/negative, active/passive) and use Machine learning with tensor flow)
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
 * Handle forward-refering pronouns
