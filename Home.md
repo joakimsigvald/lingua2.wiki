@@ -1,13 +1,12 @@
 IN PROGRESS
 ========
-
-TODO
-========
-* Optimize pattern learning
 * More flexible modifier codes - 10 bit modifier + one modifier switch:
   - 0000...0XX means must include exactly X / pattern: pq
   - 1000...0XX means must include at least X / pattern: pq*
   - 1000...000 means matches any modifier(s) / pattern: *
+
+TODO
+========
 * Optimize pattern learning
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Handle back-refering pronouns (add attributes to words (positive/negative, active/passive) and use MAchine learning with tensor flow)
