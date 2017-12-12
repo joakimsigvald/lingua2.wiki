@@ -3,16 +3,17 @@ IN PROGRESS
 
 TODO
 ========
+* Optimize pattern learning
+* More flexible modifier codes - 10 bit modifier + one modifier switch:
+  - 0000...0XX means must include exactly X / pattern: pq
+  - 1000...0XX means must include at least X / pattern: pq*
+  - 1000...000 means matches any modifier(s) / pattern: *
+* Optimize pattern learning
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Handle back-refering pronouns (add attributes to words (positive/negative, active/passive) and use MAchine learning with tensor flow)
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
 * Handle forward-refering pronouns
-* More flexible modifier codes - 10 bit modifier + one modifier switch:
-  - 0000...0XX means must include exactly X
-  - 1000...0XX means must include at least X
-  - 0111...111 means must include all modifier(s) / alt. variable: all modifiers with this pattern must be same
-  - 1111...111 means matches any modifier(s)
 * Other value-types than numbers, such as dates
 * Add more words, modifiers and classes
 * Handle synonyms
