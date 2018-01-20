@@ -1,23 +1,19 @@
 IN PROGRESS
 ========
-* More flexible modifier codes - 10 bit modifier + one modifier switch:
-  - 0000...0XX means must include exactly X / pattern: pq
-  - 1000...0XX means must include at least X / pattern: pq*
-  - 1000...000 means matches any modifier(s) / pattern: *
+* Optimization
 
 TODO
 ========
-* Optimize pattern learning
-* Standard variations for word-forms as rules, only record deviations in word lists
-* Handle back-refering pronouns (add attributes to words (positive/negative, active/passive) and use Machine learning with tensor flow)
+* Refactor and document translator/learning
+* Handle synonyms
+* Special handling of references: assign each reference to one noun and copy modifier from that noun 
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
-* Handle forward-refering pronouns
+* Wildcards for wordclases
+* Standard variations for word-forms as rules, only record deviations in word lists
 * Other value-types than numbers, such as dates
-* Add more words, modifiers and classes
-* Handle synonyms
 * Learn words by mapping unknown words to grammatical form in known sequence
-* Use neural network to select synonym (add flaworto words)
+* Use neural network to select synonym (add flawor to words)
 * Migrate to Azure
 * Make tool for maintaining theasaurus and re-train neural network with new positive and negative example
 * Allow to browse all examples and change examples
@@ -27,6 +23,10 @@ TODO
 
 DONE
 ========
+* More flexible modifier codes - 10 bit modifier + one modifier switch:
+  - 0000...0XX means must include exactly X / pattern: pq
+  - 1000...0XX means must include at least X / pattern: pq*
+  - 1000...000 means matches any modifier(s) / pattern: *
 * Codify translation into token/wordclass/modifier's as compact as possible
 * Handwrite patterns for scoring (negative and positive); add sum of matching score for total score of each sequence
 make sure definite possessive tests pass
