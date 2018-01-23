@@ -1,16 +1,19 @@
 IN PROGRESS
 ========
+* Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
+  - add be to verbs or use Auxireries as verbs?
+  - store single auxileries instead of combinatnios in word list?
 * Optimization
 
 TODO
 ========
 * Refactor and document translator/learning
-* Handle synonyms
 * Special handling of references: assign each reference to one noun and copy modifier from that noun 
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
 * Wildcards for wordclases
 * Standard variations for word-forms as rules, only record deviations in word lists
+* Handle synonyms
 * Other value-types than numbers, such as dates
 * Learn words by mapping unknown words to grammatical form in known sequence
 * Use neural network to select synonym (add flawor to words)
