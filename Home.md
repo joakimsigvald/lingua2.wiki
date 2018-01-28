@@ -1,14 +1,16 @@
 IN PROGRESS
 ========
-* Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
-  - add be to verbs or use Auxireries as verbs?
-  - store single auxileries instead of combinatnios in word list?
-* Optimization
+* TDD of Capitalization
 
 TODO
 ========
+* Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
+  - add be to verbs or use Auxireries as verbs?
+  - store single auxileries instead of combinations in word list?
+* Optimization of learning
 * Refactor and document translator/learning
-* Special handling of references: assign each reference to one noun and copy modifier from that noun 
+* Special handling of references: assign each reference to one noun and copy modifier from that noun
+  - find all possible reference assignment, assign scores based on proximity (distance, modifications) and choose the one with lowest score 
   - The *police* refused the protesters permit because *they* feared violence
   - The police refused the *protesters* permit because *they* advocated violence
 * Wildcards for wordclases
