@@ -1,12 +1,11 @@
 IN PROGRESS
 ========
-* TDD of Capitalization
-
-TODO
-========
 * Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
   - add be to verbs or use Auxireries as verbs?
   - store single auxileries instead of combinations in word list?
+
+TODO
+========
 * Optimization of learning
 * Refactor and document translator/learning
 * Special handling of references: assign each reference to one noun and copy modifier from that noun
@@ -16,6 +15,8 @@ TODO
 * Wildcards for wordclases
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Handle synonyms
+  - make sparse 2D-grid with all words: 0-1 for possibility that word A occur in combination with word B
+  - after selecting grammatical sequence, take all possible combinations of synonyms and compute maximal likelyhood
 * Other value-types than numbers, such as dates
 * Learn words by mapping unknown words to grammatical form in known sequence
 * Use neural network to select synonym (add flawor to words)
@@ -28,6 +29,7 @@ TODO
 
 DONE
 ========
+* Capitalizer
 * More flexible modifier codes - 10 bit modifier + one modifier switch:
   - 0000...0XX means must include exactly X / pattern: pq
   - 1000...0XX means must include at least X / pattern: pq*
