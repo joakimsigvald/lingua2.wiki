@@ -1,6 +1,8 @@
 IN PROGRESS
 ========
 * Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
+  - make variatinos syntax more compact by allowing use of a number for count of variatinos of same form
+    e.g. |||| -> 4|, :_t||| -> 4:_t
   - add be to verbs or use Auxireries as verbs?
   - store single auxileries instead of combinations in word list?
 
