@@ -1,14 +1,9 @@
 IN PROGRESS
 ========
-* Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
-  - make variatinos syntax more compact by allowing use of a number for count of variatinos of same form
-    e.g. |||| -> 4|, :_t||| -> 4:_t
-  - add be to verbs or use Auxireries as verbs?
-  - store single auxileries instead of combinations in word list?
+* Optimization of learning
 
 TODO
 ========
-* Optimization of learning
 * Refactor and document translator/learning
 * Special handling of references: assign each reference to one noun and copy modifier from that noun
   - find all possible reference assignment, assign scores based on proximity (distance, modifications) and choose the one with lowest score 
@@ -31,6 +26,9 @@ TODO
 
 DONE
 ========
+* Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
+  - make variatinos syntax more compact by allowing use of a number for count of variatinos of same form
+    e.g. |||| -> 4|, :_t||| -> 4:_t
 * Capitalizer
 * More flexible modifier codes - 10 bit modifier + one modifier switch:
   - 0000...0XX means must include exactly X / pattern: pq
