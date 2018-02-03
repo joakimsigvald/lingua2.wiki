@@ -1,10 +1,10 @@
 IN PROGRESS
 ========
-* Optimization of learning
+* Refactor and document translator/learning
 
 TODO
 ========
-* Refactor and document translator/learning
+* Optimization of learning
 * Special handling of references: assign each reference to one noun and copy modifier from that noun
   - find all possible reference assignment, assign scores based on proximity (distance, modifications) and choose the one with lowest score 
   - The *police* refused the protesters permit because *they* feared violence
