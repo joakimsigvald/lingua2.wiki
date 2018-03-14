@@ -1,6 +1,6 @@
 IN PROGRESS
 ========
-* Look all the way back, only apply horison forward
+* Give up learning after limited amounts of tries
 
 TODO
 ========
@@ -27,6 +27,7 @@ TODO
 
 DONE
 ========
+* Look all the way back, only apply horison forward
 * Refactor and document translator/learning
 * Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
   - make variatinos syntax more compact by allowing use of a number for count of variatinos of same form
