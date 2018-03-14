@@ -5,6 +5,7 @@ IN PROGRESS
 TODO
 ========
 * Wildcards for wordclases (except first and last)
+* Keep pattern that improves total deficit, even if for other than latest test case - to enable unlearning suboptimal patterns
 * Organize sequences as tree, so patterns are only applied to separate branches
   - remember tree and add patterns for next token in each step + remove unused branches
 * Special handling of references: assign each reference to one noun and copy modifier from that noun
