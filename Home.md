@@ -1,10 +1,9 @@
 IN PROGRESS
 ========
-* Give up learning after limited amounts of tries
+* Wildcards for wordclases (except first and last)
 
 TODO
 ========
-* Wildcards for wordclases (except first and last)
 * Keep pattern that improves total deficit, even if for other than latest test case - to enable unlearning suboptimal patterns
 * Organize sequences as tree, so patterns are only applied to separate branches
   - remember tree and add patterns for next token in each step + remove unused branches
@@ -28,6 +27,7 @@ TODO
 
 DONE
 ========
+* Give up learning after limited amounts of tries
 * Look all the way back, only apply horison forward
 * Refactor and document translator/learning
 * Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
