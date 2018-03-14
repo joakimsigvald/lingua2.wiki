@@ -1,15 +1,16 @@
 IN PROGRESS
 ========
-* Refactor and document translator/learning
+* Look all the way back, only apply horison forward
 
 TODO
 ========
-* Optimization of learning
+* Wildcards for wordclases (except first and last)
+* Organize sequences as tree, so patterns are only applied to separate branches
+  - remember tree and add patterns for next token in each step + remove unused branches
 * Special handling of references: assign each reference to one noun and copy modifier from that noun
   - find all possible reference assignment, assign scores based on proximity (distance, modifications) and choose the one with lowest score 
-  - The *police* refused the protesters permit because *they* feared violence
-  - The police refused the *protesters* permit because *they* advocated violence
-* Wildcards for wordclases
+  - The *police* -refused the protesters +permit because *they* -feared -violence
+  - The police -refused the *protesters* +permit because *they* +advocated -violence
 * Standard variations for word-forms as rules, only record deviations in word lists
 * Handle synonyms
   - make sparse 2D-grid with all words: 0-1 for possibility that word A occur in combination with word B
@@ -26,6 +27,7 @@ TODO
 
 DONE
 ========
+* Refactor and document translator/learning
 * Add perfect preteritum forms for 1st/2nd/3rd/pl before perfect form
   - make variatinos syntax more compact by allowing use of a number for count of variatinos of same form
     e.g. |||| -> 4|, :_t||| -> 4:_t
