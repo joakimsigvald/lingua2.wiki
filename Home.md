@@ -1,10 +1,9 @@
 IN PROGRESS
 ========
-* Wildcards for wordclases (except first and last)
+* Keep pattern that improves total deficit, even if for other than latest test case - to enable unlearning suboptimal patterns
 
 TODO
 ========
-* Keep pattern that improves total deficit, even if for other than latest test case - to enable unlearning suboptimal patterns
 * Organize sequences as tree, so patterns are only applied to separate branches
   - remember tree and add patterns for next token in each step + remove unused branches
 * Special handling of references: assign each reference to one noun and copy modifier from that noun
@@ -27,6 +26,7 @@ TODO
 
 DONE
 ========
+* Wildcards for wordclases (except first and last)
 * Give up learning after limited amounts of tries
 * Look all the way back, only apply horison forward
 * Refactor and document translator/learning
